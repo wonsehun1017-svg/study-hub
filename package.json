@@ -1,0 +1,9 @@
+{
+  "name": "study-hub-monorepo",
+  "private": true,
+  "description": "StudyHub Monorepo root for deployment detection",
+  "scripts": {
+    "server-dev": "cd server && npm run dev",
+    "client-dev": "cd client && npm run dev"
+  }
+}
